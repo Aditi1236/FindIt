@@ -1,7 +1,30 @@
-node_modules
-dist
+# Dependencies and generated build output
+**/node_modules/
+**/dist/
+**/coverage/
+
+# Environment files and local secrets
 .env
 .env.*
 !.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+secrets/
+
+# Local uploads and runtime logs
 server/uploads/*
 !server/uploads/.gitkeep
+*.log
+npm-debug.log*
+
+# Local IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hosting-provider local metadata
+.vercel/
